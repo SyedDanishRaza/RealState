@@ -1,0 +1,35 @@
+        :root {
+            --bs-primary: #001f3f;
+            --bs-secondary: #ffd700;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            background-color: var(--bs-primary);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://picsum.photos/seed/realestatehero/1920/1080') no-repeat center/cover;
+            color: white;
+            padding: 150px 0;
+        }
+
+        .card {
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .section-header {
+            opacity: 0;
+            transition: opacity 1s;
+        }
+
+        .section-header.visible {
+            opacity: 1;
+        }
